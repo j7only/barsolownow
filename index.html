@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bar So Low Now — Coming soon</title>
+<meta name="description" content="Bar So Low Now: over-40 coed soccer. The bar is low. The fun is not. Coming soon.">
+<meta property="og:title" content="Bar So Low Now — Coming soon">
+<meta property="og:description" content="Over-40 coed soccer. The bar is low. The fun is not.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #1B2A4A; color: #F4EFE4; font-family: Inter, system-ui, sans-serif; }
+  a { color: #E0A43A; }
+  a:hover { color: #F4EFE4; }
+
+  .page { min-height: 100vh; display: flex; flex-direction: column; align-items: center; padding: 48px 24px 32px; }
+  .bar-row { width: 100%; max-width: 1100px; display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+  .icon { width: 56px; height: 56px; display: block; }
+  .domain { margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: #C9CEDA; }
+
+  main { flex-grow: 1; width: 100%; max-width: 1100px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 56px 0 48px; gap: 28px; }
+  .eyebrow { margin: 0; font-family: Oswald, sans-serif; font-weight: 500; font-size: 18px; letter-spacing: 8px; text-transform: uppercase; color: #E0A43A; }
+
+  .wordmark { display: flex; align-items: flex-end; padding: 0 0.08em 0.06em; border-bottom: 0.13em solid #E0A43A; margin-bottom: 0.95em; font-family: Oswald, sans-serif; font-weight: 700; font-size: clamp(36px, 10vw, 112px); line-height: 1; letter-spacing: 0.03em; white-space: nowrap; color: #F4EFE4; }
+  .wordmark span { flex-shrink: 0; }
+  .ball-slot { position: relative; display: inline-block; width: 0.6em; height: 1em; }
+  .ball-slot svg { position: absolute; left: -0.01em; bottom: -0.92em; width: 0.62em; height: 0.62em; }
+
+  h1 { margin: 0; font-family: Oswald, sans-serif; font-weight: 700; font-size: clamp(28px, 4vw, 44px); line-height: 1.15; letter-spacing: 1px; max-width: 900px; }
+  h1 span { display: block; }
+  h1 .accent { color: #E0A43A; }
+  .kickoff { margin: 0; font-size: 18px; line-height: 1.6; color: #C9CEDA; max-width: 560px; }
+
+  footer { width: 100%; max-width: 1100px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-size: 14px; color: #A9B1C4; border-top: 1px solid #2E3D61; padding-top: 20px; }
+  footer p { margin: 0; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="bar-row">
+    <svg class="icon" role="img" aria-label="Bar So Low Now" viewBox="0 0 200 200">
+      <rect x="0" y="0" width="200" height="200" rx="48" fill="#F4EFE4"/>
+      <rect x="34" y="94" width="132" height="16" rx="8" fill="#E0A43A"/>
+      <circle cx="100" cy="144" r="22" fill="#1B2A4A"/>
+      <polygon points="100,136 107.6,141.5 104.7,150.5 95.3,150.5 92.4,141.5" fill="#F4EFE4"/>
+    </svg>
+    <p class="domain">barsolownow.com</p>
+  </header>
+
+  <main>
+    <p class="eyebrow">Coming soon</p>
+
+    <div class="wordmark" role="img" aria-label="Bar So Low Now">
+      <span aria-hidden="true">BAR SO L</span>
+      <span class="ball-slot" aria-hidden="true">
+        <svg viewBox="0 0 44 44">
+          <circle cx="22" cy="22" r="20" fill="#FFFFFF" stroke="#0E1729" stroke-width="2"/>
+          <polygon points="22,14.5 29.1,19.7 26.4,28.1 17.6,28.1 14.9,19.7" fill="#1B2A4A"/>
+          <g stroke="#1B2A4A" stroke-width="2" stroke-linecap="round">
+            <line x1="22" y1="14.5" x2="22" y2="2"/>
+            <line x1="29.1" y1="19.7" x2="41" y2="15.8"/>
+            <line x1="26.4" y1="28.1" x2="33.8" y2="38.2"/>
+            <line x1="17.6" y1="28.1" x2="10.2" y2="38.2"/>
+            <line x1="14.9" y1="19.7" x2="3" y2="15.8"/>
+          </g>
+        </svg>
+      </span>
+      <span aria-hidden="true">W NOW</span>
+    </div>
+
+    <h1><span>Over-40 coed soccer.</span><span class="accent">The bar is low. The fun is not.</span></h1>
+    <p class="kickoff">Kickoff: [SEASON START DATE] · [FIELD, CITY]</p>
+  </main>
+
+  <footer>
+    <p>© 2026 Bar So Low Now</p>
+    <p>Questions? <a href="mailto:[YOUR EMAIL]">[YOUR EMAIL]</a></p>
+  </footer>
+</div>
+</body>
+</html>
